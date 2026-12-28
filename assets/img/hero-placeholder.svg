@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350" role="img" aria-labelledby="hero-ph-title hero-ph-desc">
+  <title id="hero-ph-title">Тут будет видео зала салона «Оранжевый»</title>
+  <desc id="hero-ph-desc">Вертикальная заглушка 4:5 в фирменных цветах: графит, оранжевый и тёплый белый, надпись «тут будет видео».</desc>
+
+  <!-- Фон: графит -->
+  <rect width="1080" height="1350" fill="#201C19"/>
+
+  <!-- Оранжевая арка и тёплое зеркало -->
+  <path d="M210 1120V480c0-190 148-338 330-338s330 148 330 338v640Z" fill="#E8611A"/>
+  <path d="M270 1120V500c0-160 121-288 270-288s270 128 270 288v620Z" fill="#FAF6F0"/>
+
+  <!-- Светильники -->
+  <path d="M330 0v215M750 0v150" stroke="#FAF6F0" stroke-width="8" fill="none"/>
+  <circle cx="330" cy="255" r="54" fill="#E8611A"/>
+  <circle cx="750" cy="190" r="44" fill="#E8611A"/>
+
+  <!-- Кресло -->
+  <rect x="430" y="790" width="220" height="330" rx="72" fill="#201C19"/>
+  <rect x="462" y="825" width="156" height="215" rx="54" fill="#E8611A"/>
+  <rect x="345" y="1080" width="390" height="94" rx="38" fill="#201C19"/>
+  <rect x="385" y="1094" width="310" height="58" rx="28" fill="#E8611A"/>
+  <rect x="512" y="1170" width="56" height="150" rx="22" fill="#FAF6F0"/>
+  <rect x="390" y="1296" width="300" height="34" rx="17" fill="#FAF6F0"/>
+
+  <!-- Плашка с надписью -->
+  <rect x="100" y="540" width="880" height="230" rx="24" fill="#E8611A"/>
+  <text x="540" y="655" text-anchor="middle" fill="#201C19" font-family="'Onest', 'DejaVu Sans', Arial, sans-serif" font-size="72" font-weight="700">тут будет видео</text>
+  <text x="540" y="716" text-anchor="middle" fill="#201C19" font-family="'Onest', 'DejaVu Sans', Arial, sans-serif" font-size="28" font-weight="500">4:5 · без звука · автозапуск</text>
+</svg>

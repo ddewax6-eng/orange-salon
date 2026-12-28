@@ -1,0 +1,106 @@
+/* ==========================================================================
+   Токены сайта «Оранжевый» — расширенная тёплая палитра
+   Три семейства: оранжевый, графит (ink), сливочный (cream).
+   Плюс один тёплый декоративный акцент — янтарный.
+   ========================================================================== */
+
+:root {
+  /* ---------- Оранжевое семейство ---------- */
+  --orange-50: #FEF3EC;
+  --orange-100: #FCE2D2;
+  --orange-200: #F9C7A9;
+  --orange-300: #F5A676;
+  --orange-400: #F08445;
+  --orange-500: #E8611A;
+  --orange-600: #C94B10;
+  --orange-700: #9C3A0B;
+  --orange-800: #7A2E0A;
+  --orange-900: #5C2206;
+
+  /* ---------- Графитовое семейство ---------- */
+  --ink-100: #EAE4DD;
+  --ink-200: #D5CCC3;
+  --ink-300: #B0A499;
+  --ink-400: #8A7D72;
+  --ink-500: #6B6057;
+  --ink-600: #514840;
+  --ink-700: #3D3631;
+  --ink-800: #2D2824;
+  --ink-900: #201C19;
+  --ink-950: #161311;
+
+  /* ---------- Сливочное и тёплый белый ---------- */
+  --cream-50: #FDFBF7;
+  --cream-100: #FAF6F0;
+  --cream-200: #F3ECE2;
+  --cream-300: #EADFD0;
+  --cream-400: #DCCBB7;
+  --cream-500: #C8B096;
+
+  /* ---------- Тёплый декоративный акцент (не для текста) ---------- */
+  --amber: #F2B441;
+  --terracotta: #B86A3C;
+
+  /* ---------- Семантические алиасы ---------- */
+  --bg: var(--cream-100);
+  --surface: var(--cream-50);
+  --surface-2: var(--cream-200);
+  --dark: var(--ink-900);
+  --dark-2: var(--ink-800);
+
+  --ink: var(--ink-900);
+  --ink-2: var(--ink-700);
+  --muted: var(--ink-500);
+  --muted-on-dark: var(--cream-200);
+
+  --line: var(--ink-200);
+  --line-soft: var(--ink-100);
+  --line-strong: var(--ink-300);
+
+  --accent: var(--orange-500);
+  --accent-hover: var(--orange-600);
+  --accent-ink: var(--ink-900);
+
+  --red: var(--orange-800);
+  --ok: var(--ink-900);
+
+  /* ---------- Шрифты ---------- */
+  --font-body: "Onest", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-display: "Unbounded", "Onest", system-ui, Arial, sans-serif;
+
+  --fs-h1: clamp(32px, 5vw, 78px);
+  --fs-h2: clamp(28px, 3.3vw, 50px);
+  --fs-h3: clamp(20px, 1.9vw, 26px);
+  --fs-lead: clamp(16px, 1.4vw, 18px);
+  --fs-small: 14px;
+
+  /* ---------- Сетка и форма ---------- */
+  --container: 1240px;
+  --gutter: clamp(16px, 4vw, 32px);
+  --header-h: 72px;
+  --section-y: clamp(78px, 9vw, 132px);
+
+  --radius-s: 6px;
+  --radius-m: 8px;
+  --radius-l: 12px;
+  --radius-pill: 12px;
+
+  /* ---------- Жёсткие офсетные тени (без размытия) ---------- */
+  --shadow-hard: 8px 8px 0 var(--ink-900);
+  --shadow-hard-sm: 4px 4px 0 var(--ink-900);
+  --shadow-orange: 8px 8px 0 var(--orange-700);
+  --shadow-orange-sm: 4px 4px 0 var(--orange-700);
+
+  /* ---------- Переходы ---------- */
+  --t-fast: 150ms;
+  --t-mid: 200ms;
+  --ease: ease;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --t-fast: 0.01ms;
+    --t-mid: 0.01ms;
+  }
+}
